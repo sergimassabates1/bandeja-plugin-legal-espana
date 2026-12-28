@@ -1,0 +1,11 @@
+{
+  "formato": 1,
+  "id": "legal-espana",
+  "nombre": "Legal España",
+  "descripcion": "Dudas de ley española, respondidas con el texto vigente del BOE.",
+  "version": "1.0.0",
+  "autor": "Sergi Mas Sabatés",
+  "licencia": "MIT",
+  "permisos": ["chat.proponer", "chat.skills"],
+  "skills": ["consultar-boe"]
+}
